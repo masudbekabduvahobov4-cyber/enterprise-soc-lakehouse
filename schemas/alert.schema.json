@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "category", "severity", "confidence"],
+    "properties": {
+      "id": { "type": "string" },
+      "category": { "type": "string" },
+      "severity": { "type": "string" },
+      "confidence": { "type": "number" }
+    }
+  }
+}
