@@ -1,1 +1,1 @@
-
+"""SOC telemetry pipeline package."""
